@@ -1,0 +1,244 @@
+{
+  "title": "Mechanical Properties of Solids",
+  "source": "NCERT Physics, Chapter 8, Reprint 2026-27",
+  "sections": [
+    {
+      "number": "8.1",
+      "title": "Introduction",
+      "content": [
+        "Solid bodies are not perfectly rigid and can be stretched, compressed and bent when sufficient external force is applied.",
+        "Elasticity is the property by which a body tends to regain its original size and shape when the applied force is removed.",
+        "The deformation produced during this process is called elastic deformation.",
+        "Plasticity is the property of substances such as putty and mud that undergo permanent deformation.",
+        "Elastic behaviour is important in engineering design of buildings, bridges, automobiles, ropeways and other structures."
+      ]
+    },
+    {
+      "number": "8.2",
+      "title": "Stress and Strain",
+      "content": [
+        "Stress is the restoring force per unit area developed in a body.",
+        "Stress = F/A.",
+        "SI unit of stress is N m^-2 or pascal (Pa).",
+        "Longitudinal stress may be tensile or compressive.",
+        "Longitudinal strain = ΔL/L.",
+        "Shearing stress is produced by tangential forces and shearing strain = Δx/L = tan θ ≈ θ for small θ.",
+        "Hydraulic stress is produced when a body is compressed uniformly by pressure from a surrounding fluid.",
+        "Volume strain = ΔV/V.",
+        "Strain is dimensionless and has no unit or dimensional formula."
+      ],
+      "formulas": [
+        "stress = F/A",
+        "longitudinal strain = ΔL/L",
+        "shearing strain = Δx/L = tan θ ≈ θ",
+        "volume strain = ΔV/V"
+      ]
+    },
+    {
+      "number": "8.3",
+      "title": "Hooke's Law",
+      "content": [
+        "For small deformations, stress and strain are proportional to each other for many materials.",
+        "The proportionality constant is called the modulus of elasticity.",
+        "Hooke's law is an empirical law and is valid for most materials, although some materials do not exhibit a linear relationship."
+      ],
+      "formulas": [
+        "stress ∝ strain",
+        "stress = k × strain"
+      ]
+    },
+    {
+      "number": "8.4",
+      "title": "Stress-Strain Curve",
+      "content": [
+        "The stress-strain curve is obtained experimentally by applying increasing tensile loads and recording stress and strain.",
+        "Region O-A is linear and obeys Hooke's law. The body returns to its original dimensions when the load is removed.",
+        "Point B is the yield point or elastic limit and the corresponding stress is called yield strength.",
+        "Beyond the yield strength, plastic deformation occurs and the body may acquire a permanent set.",
+        "Point D represents ultimate tensile strength.",
+        "Fracture occurs at point E.",
+        "A material is brittle when the ultimate strength and fracture points are close, and ductile when they are far apart.",
+        "Elastomers such as rubber and elastic tissue of aorta can undergo large strains but do not necessarily obey Hooke's law over most of their elastic region."
+      ],
+      "points": [
+        "O: beginning",
+        "A: end of linear elastic region",
+        "B: yield point/elastic limit",
+        "D: ultimate tensile strength",
+        "E: fracture point"
+      ]
+    },
+    {
+      "number": "8.5",
+      "title": "Elastic Moduli",
+      "subsections": [
+        {
+          "number": "8.5.1",
+          "title": "Young's Modulus",
+          "content": [
+            "Young's modulus is the ratio of tensile or compressive stress to longitudinal strain.",
+            "Its SI unit is N m^-2 or Pa.",
+            "A larger Young's modulus means a larger force is required to produce a small change in length.",
+            "The chapter notes that steel is more elastic than copper, brass and aluminium in this sense."
+          ],
+          "formulas": [
+            "Y = σ/ε",
+            "Y = (F/A)/(ΔL/L)",
+            "Y = FL/(AΔL)",
+            "ΔL = FL/(YA)"
+          ]
+        },
+        {
+          "number": "8.5.2",
+          "title": "Shear Modulus",
+          "content": [
+            "The ratio of shearing stress to shearing strain is called shear modulus or modulus of rigidity.",
+            "It is denoted by G.",
+            "Its SI unit is N m^-2 or Pa.",
+            "For most materials, G ≈ Y/3."
+          ],
+          "formulas": [
+            "G = shearing stress/shearing strain",
+            "G = (F/A)/(Δx/L)",
+            "G = FL/(AΔx)",
+            "G = F/(Aθ)",
+            "σs = Gθ"
+          ]
+        },
+        {
+          "number": "8.5.3",
+          "title": "Bulk Modulus",
+          "content": [
+            "Bulk modulus is the ratio of hydraulic stress to the corresponding volume strain.",
+            "The negative sign indicates that an increase in pressure produces a decrease in volume.",
+            "Bulk modulus is positive for an equilibrium system.",
+            "Compressibility is the reciprocal of bulk modulus.",
+            "Solids are least compressible, while gases are most compressible."
+          ],
+          "formulas": [
+            "B = -p/(ΔV/V)",
+            "compressibility k = 1/B = -(1/Δp)(ΔV/V)"
+          ]
+        },
+        {
+          "number": "8.5.4",
+          "title": "Poisson's Ratio",
+          "content": [
+            "Lateral strain is the strain perpendicular to the applied force.",
+            "Poisson's ratio is the ratio of lateral strain to longitudinal strain.",
+            "It is dimensionless and depends on the nature of the material.",
+            "For steels the value given is between 0.28 and 0.30, and for aluminium alloys it is about 0.33."
+          ],
+          "formulas": [
+            "Poisson's ratio = (Δd/d)/(ΔL/L)",
+            "Poisson's ratio = (Δd/ΔL)(L/d)"
+          ]
+        },
+        {
+          "number": "8.5.5",
+          "title": "Elastic Potential Energy in a Stretched Wire",
+          "content": [
+            "Work done against inter-atomic forces during stretching is stored as elastic potential energy.",
+            "The energy density is elastic potential energy per unit volume."
+          ],
+          "formulas": [
+            "U = 1/2 × Y × A × l^2/L",
+            "u = 1/2 × stress × strain",
+            "u = 1/2 × Y × strain^2"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "8.6",
+      "title": "Applications of Elastic Behaviour of Materials",
+      "content": [
+        "Elastic behaviour is important in structural engineering and manufacturing design.",
+        "Crane ropes must be designed so that the load does not permanently deform the rope.",
+        "A large margin of safety is generally provided for crane ropes.",
+        "Ropes are made from several thin wires braided together for flexibility, manufacture and strength.",
+        "Bridges and buildings must withstand traffic loads, wind forces, their own weight and bending effects.",
+        "For a beam loaded at the centre, the sag depends on load, span, breadth, depth and Young's modulus.",
+        "Increasing beam depth is more effective than increasing breadth in reducing bending for a given material.",
+        "Suitable cross-sectional shapes help reduce weight while maintaining strength and reducing buckling.",
+        "The elastic properties of rocks also provide an explanation for the approximate maximum height of mountains."
+      ],
+      "formulas": [
+        "A ≥ W/σy = Mg/σy",
+        "δ = Wl^3/(4bd^3Y)"
+      ]
+    }
+  ],
+  "key_summary": [
+    "Stress is restoring force per unit area; strain is fractional change in dimension.",
+    "Three main types of stress discussed are tensile/compressive, shearing and hydraulic stress.",
+    "Hooke's law states that stress is proportional to strain for small deformations in the applicable region.",
+    "Young's modulus, shear modulus and bulk modulus describe different types of elastic response.",
+    "Young's modulus and shear modulus are relevant only for solids; bulk modulus applies to solids, liquids and gases.",
+    "A material with a large Young's modulus requires a large force to produce a small change in length."
+  ],
+  "examples": [
+    "Example 8.1: Structural steel rod; calculate stress, elongation and strain.",
+    "Example 8.2: Copper and steel wires connected end-to-end; determine applied load from total elongation.",
+    "Example 8.3: Compression of thighbones in a human pyramid.",
+    "Example 8.4: Shear displacement of a lead slab.",
+    "Example 8.5: Fractional compression of water at the bottom of the Indian Ocean."
+  ],
+  "tables": {
+    "shear_modulus_GPa": {
+      "Aluminium": 25,
+      "Brass": 36,
+      "Copper": 42,
+      "Glass": 23,
+      "Iron": 70,
+      "Lead": 5.6,
+      "Nickel": 77,
+      "Steel": 84,
+      "Tungsten": 150,
+      "Wood": 10
+    },
+    "bulk_modulus_GPa": {
+      "Aluminium": 72,
+      "Brass": 61,
+      "Copper": 140,
+      "Glass": 37,
+      "Iron": 100,
+      "Nickel": 260,
+      "Steel": 160,
+      "Water": 2.2,
+      "Ethanol": 0.9,
+      "Carbon disulphide": 1.56,
+      "Glycerine": 4.76,
+      "Mercury": 25,
+      "Air at STP": 0.0001
+    }
+  },
+  "points_to_ponder": [
+    "Tensile stress in a suspended wire is F/A, not 2F/A.",
+    "Hooke's law is valid only in the linear part of the stress-strain curve.",
+    "Young's modulus and shear modulus are relevant only for solids.",
+    "Bulk modulus applies to solids, liquids and gases.",
+    "A large Young's modulus means a large force is required to produce a small change in length.",
+    "A material that stretches less for a given load is considered more elastic, despite the common everyday misconception.",
+    "Longitudinal deformation can also produce lateral strain, described using Poisson's ratio.",
+    "Stress is not a vector quantity."
+  ],
+  "exercises": [
+    "8.1 Ratio of Young's moduli of steel and copper wires.",
+    "8.2 Young's modulus and approximate yield strength from a stress-strain curve.",
+    "8.3 Compare Young's modulus and strength of materials A and B from stress-strain graphs.",
+    "8.4 Evaluate statements about Young's modulus of rubber and stretching of a coil.",
+    "8.5 Elongations of steel and brass wires.",
+    "8.6 Vertical deflection of an aluminium cube under shear.",
+    "8.7 Compressional strain of four hollow cylindrical mild-steel columns.",
+    "8.8 Strain in a copper piece under tensile force.",
+    "8.9 Maximum load supported by a steel cable.",
+    "8.10 Ratios of diameters of copper and iron wires for equal tension.",
+    "8.11 Elongation of a steel wire during vertical circular motion.",
+    "8.12 Bulk modulus of water and comparison with air.",
+    "8.13 Density of water at a specified pressure.",
+    "8.14 Fractional change in volume of a glass slab under hydraulic pressure.",
+    "8.15 Volume contraction of a copper cube under hydraulic pressure.",
+    "8.16 Pressure change required to compress one litre of water by 0.10%."
+  ]
+}
